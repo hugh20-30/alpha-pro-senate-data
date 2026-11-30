@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T20:55:30.320Z",
+  "generatedAt": "2026-11-30T09:00:51.864Z",
   "source": "https://efdsearch.senate.gov",
-  "filingsProcessed": 242,
-  "filingsFailed": 43,
+  "filingsProcessed": 286,
+  "filingsFailed": 0,
   "filingsPaper": 30,
-  "tradeCount": 1269,
+  "tradeCount": 1417,
   "trades": [
     {
       "name": "Rafael E Cruz",
@@ -16,6 +16,18 @@
       "date": "Nov 11, 2026",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/f0f7eba0-ca09-4b80-a97b-64b6dafb835e/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John W Hickenlooper",
+      "ticker": "FWONK",
+      "action": "SELL",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2026-11-09",
+      "date": "Nov 9, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
       "source": "senate-efd"
     },
     {
@@ -55,6 +67,18 @@
       "source": "senate-efd"
     },
     {
+      "name": "John W Hickenlooper",
+      "ticker": "SIRI",
+      "action": "SELL",
+      "value": "$50,001 - $100,000",
+      "valueMid": 75001,
+      "dateISO": "2026-11-04",
+      "date": "Nov 4, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
+      "source": "senate-efd"
+    },
+    {
       "name": "Richard Blumenthal",
       "ticker": "STLN",
       "action": "SELL",
@@ -64,6 +88,18 @@
       "date": "Nov 4, 2026",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John W Hickenlooper",
+      "ticker": "SIRI",
+      "action": "SELL",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2026-10-29",
+      "date": "Oct 29, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
       "source": "senate-efd"
     },
     {
@@ -1279,6 +1315,18 @@
       "source": "senate-efd"
     },
     {
+      "name": "James Banks",
+      "ticker": "PTON",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-06-05",
+      "date": "Jun 5, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/59c6f909-ad10-429d-8a8c-df81b00cf5fd/",
+      "source": "senate-efd"
+    },
+    {
       "name": "John Boozman",
       "ticker": "BSX",
       "action": "SELL",
@@ -1347,7 +1395,7 @@
       "dateISO": "2026-05-27",
       "date": "May 27, 2026",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/a9754ff5-901a-4877-b7be-a647bd361c52/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
       "source": "senate-efd"
     },
     {
@@ -1359,7 +1407,7 @@
       "dateISO": "2026-05-27",
       "date": "May 27, 2026",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/a9754ff5-901a-4877-b7be-a647bd361c52/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
       "source": "senate-efd"
     },
     {
@@ -1371,7 +1419,7 @@
       "dateISO": "2026-05-27",
       "date": "May 27, 2026",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/a9754ff5-901a-4877-b7be-a647bd361c52/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
       "source": "senate-efd"
     },
     {
@@ -1383,7 +1431,7 @@
       "dateISO": "2026-05-27",
       "date": "May 27, 2026",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/a9754ff5-901a-4877-b7be-a647bd361c52/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
       "source": "senate-efd"
     },
     {
@@ -1395,7 +1443,19 @@
       "dateISO": "2026-05-27",
       "date": "May 27, 2026",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/a9754ff5-901a-4877-b7be-a647bd361c52/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "SPYM",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-05-27",
+      "date": "May 27, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
       "source": "senate-efd"
     },
     {
@@ -1407,7 +1467,7 @@
       "dateISO": "2026-05-27",
       "date": "May 27, 2026",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/a9754ff5-901a-4877-b7be-a647bd361c52/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
       "source": "senate-efd"
     },
     {
@@ -1419,7 +1479,7 @@
       "dateISO": "2026-05-27",
       "date": "May 27, 2026",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/a9754ff5-901a-4877-b7be-a647bd361c52/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
       "source": "senate-efd"
     },
     {
@@ -1431,7 +1491,19 @@
       "dateISO": "2026-05-27",
       "date": "May 27, 2026",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/a9754ff5-901a-4877-b7be-a647bd361c52/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "FTGC",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-05-27",
+      "date": "May 27, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
       "source": "senate-efd"
     },
     {
@@ -1443,7 +1515,139 @@
       "dateISO": "2026-05-27",
       "date": "May 27, 2026",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/a9754ff5-901a-4877-b7be-a647bd361c52/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "SCHP",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-05-27",
+      "date": "May 27, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2e076759-19df-458d-a3be-53610b8be5d0/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "JMBS",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-05-27",
+      "date": "May 27, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2e076759-19df-458d-a3be-53610b8be5d0/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "IEF",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-05-27",
+      "date": "May 27, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2e076759-19df-458d-a3be-53610b8be5d0/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "TLH",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-05-27",
+      "date": "May 27, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2e076759-19df-458d-a3be-53610b8be5d0/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "CMBS",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-05-27",
+      "date": "May 27, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2e076759-19df-458d-a3be-53610b8be5d0/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "MBB",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-05-27",
+      "date": "May 27, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2e076759-19df-458d-a3be-53610b8be5d0/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "AGZ",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-05-27",
+      "date": "May 27, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2e076759-19df-458d-a3be-53610b8be5d0/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "GBIL",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-05-27",
+      "date": "May 27, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2e076759-19df-458d-a3be-53610b8be5d0/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "GIGB",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-05-27",
+      "date": "May 27, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2e076759-19df-458d-a3be-53610b8be5d0/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "XFIV",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-05-27",
+      "date": "May 27, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2e076759-19df-458d-a3be-53610b8be5d0/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "XTWO",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-05-27",
+      "date": "May 27, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2e076759-19df-458d-a3be-53610b8be5d0/",
       "source": "senate-efd"
     },
     {
@@ -1467,7 +1671,43 @@
       "dateISO": "2026-05-15",
       "date": "May 15, 2026",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/a9754ff5-901a-4877-b7be-a647bd361c52/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "ACN",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-05-15",
+      "date": "May 15, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "PLTR",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-05-15",
+      "date": "May 15, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2e076759-19df-458d-a3be-53610b8be5d0/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "ALB",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-05-15",
+      "date": "May 15, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2e076759-19df-458d-a3be-53610b8be5d0/",
       "source": "senate-efd"
     },
     {
@@ -1479,7 +1719,7 @@
       "dateISO": "2026-05-13",
       "date": "May 13, 2026",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/a9754ff5-901a-4877-b7be-a647bd361c52/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
       "source": "senate-efd"
     },
     {
@@ -1491,7 +1731,7 @@
       "dateISO": "2026-05-13",
       "date": "May 13, 2026",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/a9754ff5-901a-4877-b7be-a647bd361c52/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
       "source": "senate-efd"
     },
     {
@@ -1503,7 +1743,7 @@
       "dateISO": "2026-05-13",
       "date": "May 13, 2026",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/a9754ff5-901a-4877-b7be-a647bd361c52/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
       "source": "senate-efd"
     },
     {
@@ -1515,7 +1755,7 @@
       "dateISO": "2026-05-13",
       "date": "May 13, 2026",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/a9754ff5-901a-4877-b7be-a647bd361c52/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
       "source": "senate-efd"
     },
     {
@@ -1527,7 +1767,55 @@
       "dateISO": "2026-05-13",
       "date": "May 13, 2026",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/a9754ff5-901a-4877-b7be-a647bd361c52/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/727b4eb6-d8c7-4792-aa5b-c651c2d72f9c/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "GIGB",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-05-13",
+      "date": "May 13, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2e076759-19df-458d-a3be-53610b8be5d0/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "XFIV",
+      "action": "BUY",
+      "value": "$50,001 - $100,000",
+      "valueMid": 75001,
+      "dateISO": "2026-05-13",
+      "date": "May 13, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2e076759-19df-458d-a3be-53610b8be5d0/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Sheldon Whitehouse",
+      "ticker": "NVDA",
+      "action": "SELL",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2026-05-08",
+      "date": "May 8, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/4aa0094d-d9da-4a05-aa13-6d9f5d376105/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Sheldon Whitehouse",
+      "ticker": "ORCL",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2026-05-07",
+      "date": "May 7, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/4aa0094d-d9da-4a05-aa13-6d9f5d376105/",
       "source": "senate-efd"
     },
     {
@@ -1552,6 +1840,18 @@
       "date": "May 7, 2026",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/3f315067-5f69-42b3-b32d-063ce735957b/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Bernie Moreno",
+      "ticker": "ETOR",
+      "action": "SELL",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2026-05-06",
+      "date": "May 6, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/86810b3e-3dee-4e8e-9b47-6d3822385b7d/",
       "source": "senate-efd"
     },
     {
@@ -8779,6 +9079,30 @@
       "source": "senate-efd"
     },
     {
+      "name": "David H McCormick",
+      "ticker": "BITB",
+      "action": "BUY",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-11-25",
+      "date": "Nov 25, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5d118fc0-14f4-426a-8d38-05056392b4d8/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "David H McCormick",
+      "ticker": "BITB",
+      "action": "BUY",
+      "value": "$50,001 - $100,000",
+      "valueMid": 75001,
+      "dateISO": "2025-11-24",
+      "date": "Nov 24, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5d118fc0-14f4-426a-8d38-05056392b4d8/",
+      "source": "senate-efd"
+    },
+    {
       "name": "John Boozman",
       "ticker": "VEA",
       "action": "SELL",
@@ -8888,6 +9212,126 @@
     },
     {
       "name": "John Boozman",
+      "ticker": "MDY",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-21",
+      "date": "Nov 21, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2c4705cc-0f3e-4105-9093-f82fcec8bacd/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "PYPL",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-21",
+      "date": "Nov 21, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2c4705cc-0f3e-4105-9093-f82fcec8bacd/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "JMBS",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-21",
+      "date": "Nov 21, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2c4705cc-0f3e-4105-9093-f82fcec8bacd/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "CMBS",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-21",
+      "date": "Nov 21, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2c4705cc-0f3e-4105-9093-f82fcec8bacd/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "MBB",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-21",
+      "date": "Nov 21, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2c4705cc-0f3e-4105-9093-f82fcec8bacd/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "GIGB",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-21",
+      "date": "Nov 21, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2c4705cc-0f3e-4105-9093-f82fcec8bacd/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Sheldon Whitehouse",
+      "ticker": "GH",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-21",
+      "date": "Nov 21, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/00818cb5-a732-46ec-82f8-38dd6247072a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Sheldon Whitehouse",
+      "ticker": "KO",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-21",
+      "date": "Nov 21, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/00818cb5-a732-46ec-82f8-38dd6247072a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Sheldon Whitehouse",
+      "ticker": "HSY",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-21",
+      "date": "Nov 21, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/00818cb5-a732-46ec-82f8-38dd6247072a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Tina Smith",
+      "ticker": "HBAN",
+      "action": "SELL",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2025-11-21",
+      "date": "Nov 21, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/82093483-e915-4a5d-bb4b-e40431d79f99/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
       "ticker": "RNWGX",
       "action": "SELL",
       "value": "$1,001 - $15,000",
@@ -8924,6 +9368,42 @@
     },
     {
       "name": "John Boozman",
+      "ticker": "RNWAX",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-20",
+      "date": "Nov 20, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/3a779539-8451-49d2-8419-d3eb72c7922a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "WWSYX",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-20",
+      "date": "Nov 20, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2c4705cc-0f3e-4105-9093-f82fcec8bacd/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Gary C Peters",
+      "ticker": "CAG",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-14",
+      "date": "Nov 14, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/b9164fd3-7f99-4060-8e86-7ad89350cd03/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
       "ticker": "CRM",
       "action": "SELL",
       "value": "$1,001 - $15,000",
@@ -8932,6 +9412,126 @@
       "date": "Nov 13, 2025",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "ANET",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-13",
+      "date": "Nov 13, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2c4705cc-0f3e-4105-9093-f82fcec8bacd/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "AMZN",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-13",
+      "date": "Nov 13, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2c4705cc-0f3e-4105-9093-f82fcec8bacd/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "META",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-13",
+      "date": "Nov 13, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1f88d468-fa98-4064-bc40-05cc6f58b555/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "PAYX",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-13",
+      "date": "Nov 13, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1f88d468-fa98-4064-bc40-05cc6f58b555/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "LOW",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-13",
+      "date": "Nov 13, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1f88d468-fa98-4064-bc40-05cc6f58b555/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Rafael E Cruz",
+      "ticker": "GS",
+      "action": "SELL",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2025-11-11",
+      "date": "Nov 11, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/4290febc-6042-4538-a193-08a9f941647c/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "COF",
+      "action": "BUY",
+      "value": "$50,001 - $100,000",
+      "valueMid": 75001,
+      "dateISO": "2025-11-10",
+      "date": "Nov 10, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/86adfb06-a8b5-4bc9-ad3e-9c8e24a8ba30/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "CSX",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-11-10",
+      "date": "Nov 10, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/86adfb06-a8b5-4bc9-ad3e-9c8e24a8ba30/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "ZTS",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-11-10",
+      "date": "Nov 10, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/86adfb06-a8b5-4bc9-ad3e-9c8e24a8ba30/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "PNR",
+      "action": "BUY",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-11-10",
+      "date": "Nov 10, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/86adfb06-a8b5-4bc9-ad3e-9c8e24a8ba30/",
       "source": "senate-efd"
     },
     {
@@ -9019,6 +9619,294 @@
       "source": "senate-efd"
     },
     {
+      "name": "John Boozman",
+      "ticker": "VEA",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-06",
+      "date": "Nov 6, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2c4705cc-0f3e-4105-9093-f82fcec8bacd/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "VWO",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-06",
+      "date": "Nov 6, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2c4705cc-0f3e-4105-9093-f82fcec8bacd/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Lindsey Graham",
+      "ticker": "VWUAX",
+      "action": "BUY",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2025-11-06",
+      "date": "Nov 6, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/8a072cb0-269a-47d2-a859-c2d730c94064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Lindsey Graham",
+      "ticker": "VWUSX",
+      "action": "SELL",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2025-11-06",
+      "date": "Nov 6, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/8a072cb0-269a-47d2-a859-c2d730c94064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "FI",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-11-03",
+      "date": "Nov 3, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/849c731f-a2a7-4ed8-91ad-8fee325ab75e/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "CMG",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-11-03",
+      "date": "Nov 3, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/849c731f-a2a7-4ed8-91ad-8fee325ab75e/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "MSFT",
+      "action": "BUY",
+      "value": "$250,001 - $500,000",
+      "valueMid": 375001,
+      "dateISO": "2025-11-03",
+      "date": "Nov 3, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/849c731f-a2a7-4ed8-91ad-8fee325ab75e/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "BRK.B",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-11-03",
+      "date": "Nov 3, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/849c731f-a2a7-4ed8-91ad-8fee325ab75e/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "TMUS",
+      "action": "SELL",
+      "value": "$50,001 - $100,000",
+      "valueMid": 75001,
+      "dateISO": "2025-11-03",
+      "date": "Nov 3, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/849c731f-a2a7-4ed8-91ad-8fee325ab75e/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "TPYP",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-11-03",
+      "date": "Nov 3, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/6be39035-04e2-432c-8fcb-0b4866041d11/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "OMC",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-10-31",
+      "date": "Oct 31, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/6be39035-04e2-432c-8fcb-0b4866041d11/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "META",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-10-31",
+      "date": "Oct 31, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/97a4172e-e2d9-4dea-9014-d8aa2134d628/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "MSFT",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-10-29",
+      "date": "Oct 29, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/defd46d8-f9db-46d6-96f9-77bebce203b6/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "IBM",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-10-29",
+      "date": "Oct 29, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/defd46d8-f9db-46d6-96f9-77bebce203b6/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Sheldon Whitehouse",
+      "ticker": "PGR",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-10-27",
+      "date": "Oct 27, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/51a44263-fbff-415d-81fb-abf32d197db9/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "LLY",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-10-24",
+      "date": "Oct 24, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/defd46d8-f9db-46d6-96f9-77bebce203b6/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "MSFT",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-10-22",
+      "date": "Oct 22, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/defd46d8-f9db-46d6-96f9-77bebce203b6/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "PAYX",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-10-21",
+      "date": "Oct 21, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/defd46d8-f9db-46d6-96f9-77bebce203b6/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "LOW",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-10-21",
+      "date": "Oct 21, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/defd46d8-f9db-46d6-96f9-77bebce203b6/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "LOW",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-10-20",
+      "date": "Oct 20, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/defd46d8-f9db-46d6-96f9-77bebce203b6/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Sheldon Whitehouse",
+      "ticker": "NVDA",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-10-20",
+      "date": "Oct 20, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/51a44263-fbff-415d-81fb-abf32d197db9/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "COST",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-10-17",
+      "date": "Oct 17, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/defd46d8-f9db-46d6-96f9-77bebce203b6/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "CVX",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-10-17",
+      "date": "Oct 17, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/defd46d8-f9db-46d6-96f9-77bebce203b6/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "COST",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-10-09",
+      "date": "Oct 9, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/97a4172e-e2d9-4dea-9014-d8aa2134d628/",
+      "source": "senate-efd"
+    },
+    {
       "name": "Thomas H Tuberville",
       "ticker": "PEP",
       "action": "SELL",
@@ -9088,6 +9976,90 @@
       "date": "Oct 7, 2025",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/1a5e6752-653a-4b11-82b6-efd51d466bb6/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "URNM",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-10-03",
+      "date": "Oct 3, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/6be39035-04e2-432c-8fcb-0b4866041d11/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "LITP",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-10-03",
+      "date": "Oct 3, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/6be39035-04e2-432c-8fcb-0b4866041d11/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "SLV",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-10-03",
+      "date": "Oct 3, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/6be39035-04e2-432c-8fcb-0b4866041d11/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "EMLP",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-10-03",
+      "date": "Oct 3, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/6be39035-04e2-432c-8fcb-0b4866041d11/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "FTGC",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-10-03",
+      "date": "Oct 3, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/97a4172e-e2d9-4dea-9014-d8aa2134d628/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "EIPI",
+      "action": "BUY",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-10-03",
+      "date": "Oct 3, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/97a4172e-e2d9-4dea-9014-d8aa2134d628/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "IQV",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-10-02",
+      "date": "Oct 2, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/6be39035-04e2-432c-8fcb-0b4866041d11/",
       "source": "senate-efd"
     },
     {
@@ -9187,6 +10159,30 @@
       "source": "senate-efd"
     },
     {
+      "name": "Jerry Moran,",
+      "ticker": "GOOG",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-09-23",
+      "date": "Sep 23, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/b83b6502-520b-4403-9777-60f6c2d93bc1/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Jerry Moran,",
+      "ticker": "BRK.B",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-09-23",
+      "date": "Sep 23, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/b83b6502-520b-4403-9777-60f6c2d93bc1/",
+      "source": "senate-efd"
+    },
+    {
       "name": "Markwayne Mullin",
       "ticker": "WAB",
       "action": "SELL",
@@ -9223,6 +10219,30 @@
       "source": "senate-efd"
     },
     {
+      "name": "Shelley M Capito",
+      "ticker": "MSFT",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-09-18",
+      "date": "Sep 18, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/8bf1954e-5a3d-4258-a57d-cdc73c0ff1f4/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "AAPL",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-09-18",
+      "date": "Sep 18, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/8bf1954e-5a3d-4258-a57d-cdc73c0ff1f4/",
+      "source": "senate-efd"
+    },
+    {
       "name": "John Boozman",
       "ticker": "GOOGL",
       "action": "BUY",
@@ -9232,6 +10252,18 @@
       "date": "Sep 17, 2025",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/27f15751-bcec-4e3e-a0ab-d7e843c08d06/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "MU",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-09-17",
+      "date": "Sep 17, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/f87f8a40-efa5-43df-ad71-56327f5a18ce/",
       "source": "senate-efd"
     },
     {
@@ -9296,6 +10328,90 @@
     },
     {
       "name": "John Boozman",
+      "ticker": "JMBS",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-09-16",
+      "date": "Sep 16, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/f87f8a40-efa5-43df-ad71-56327f5a18ce/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "CMBS",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-09-16",
+      "date": "Sep 16, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/f87f8a40-efa5-43df-ad71-56327f5a18ce/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "TLT",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-09-16",
+      "date": "Sep 16, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/f87f8a40-efa5-43df-ad71-56327f5a18ce/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "MBB",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-09-16",
+      "date": "Sep 16, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/f87f8a40-efa5-43df-ad71-56327f5a18ce/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "AGZ",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-09-16",
+      "date": "Sep 16, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/f87f8a40-efa5-43df-ad71-56327f5a18ce/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "GBIL",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-09-16",
+      "date": "Sep 16, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/f87f8a40-efa5-43df-ad71-56327f5a18ce/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "GIGB",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-09-16",
+      "date": "Sep 16, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/f87f8a40-efa5-43df-ad71-56327f5a18ce/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
       "ticker": "ETN",
       "action": "BUY",
       "value": "$1,001 - $15,000",
@@ -9304,6 +10420,18 @@
       "date": "Sep 12, 2025",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/27f15751-bcec-4e3e-a0ab-d7e843c08d06/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "ORCL",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-09-12",
+      "date": "Sep 12, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/f87f8a40-efa5-43df-ad71-56327f5a18ce/",
       "source": "senate-efd"
     },
     {
@@ -9403,6 +10531,42 @@
       "source": "senate-efd"
     },
     {
+      "name": "John W Hickenlooper",
+      "ticker": "INTU",
+      "action": "BUY",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2025-09-02",
+      "date": "Sep 2, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/8a808088-5410-434a-a082-cf86637ba3d7/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John W Hickenlooper",
+      "ticker": "PEP",
+      "action": "SELL",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2025-09-02",
+      "date": "Sep 2, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/8a808088-5410-434a-a082-cf86637ba3d7/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John W Hickenlooper",
+      "ticker": "PANW",
+      "action": "BUY",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2025-09-02",
+      "date": "Sep 2, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/8a808088-5410-434a-a082-cf86637ba3d7/",
+      "source": "senate-efd"
+    },
+    {
       "name": "A. Mitchell McConnell, Jr.",
       "ticker": "WFC",
       "action": "BUY",
@@ -9412,6 +10576,18 @@
       "date": "Sep 1, 2025",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/bf5feb82-a589-4318-a3ba-5905269d580a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "James Conley Justice, II",
+      "ticker": "PEBO",
+      "action": "SELL",
+      "value": "$250,001 - $500,000",
+      "valueMid": 375001,
+      "dateISO": "2025-08-28",
+      "date": "Aug 28, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/8ee74188-75a9-4289-b6bd-5ccb94fd6b18/",
       "source": "senate-efd"
     },
     {
@@ -9992,6 +11168,102 @@
     },
     {
       "name": "John Boozman",
+      "ticker": "WMT",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-07-31",
+      "date": "Jul 31, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/796ac37b-f491-4311-b8aa-fe2c233f2487/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "GE",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-07-31",
+      "date": "Jul 31, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/796ac37b-f491-4311-b8aa-fe2c233f2487/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "CL",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-07-31",
+      "date": "Jul 31, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1e086831-c7e8-43cd-a11d-dd366a27f400/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "PPG",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-07-31",
+      "date": "Jul 31, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1e086831-c7e8-43cd-a11d-dd366a27f400/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "GD",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-07-31",
+      "date": "Jul 31, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1e086831-c7e8-43cd-a11d-dd366a27f400/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "PPG",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-07-30",
+      "date": "Jul 30, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1e086831-c7e8-43cd-a11d-dd366a27f400/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "META",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-07-29",
+      "date": "Jul 29, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1e086831-c7e8-43cd-a11d-dd366a27f400/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "GOOGL",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-07-29",
+      "date": "Jul 29, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1e086831-c7e8-43cd-a11d-dd366a27f400/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
       "ticker": "JPM",
       "action": "SELL",
       "value": "$1,001 - $15,000",
@@ -10267,6 +11539,78 @@
       "source": "senate-efd"
     },
     {
+      "name": "Shelley M Capito",
+      "ticker": "AVGO",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-07-18",
+      "date": "Jul 18, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1e086831-c7e8-43cd-a11d-dd366a27f400/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "JPM",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-07-18",
+      "date": "Jul 18, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1e086831-c7e8-43cd-a11d-dd366a27f400/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "MSFT",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-07-18",
+      "date": "Jul 18, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1e086831-c7e8-43cd-a11d-dd366a27f400/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "AAPL",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-07-18",
+      "date": "Jul 18, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1e086831-c7e8-43cd-a11d-dd366a27f400/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "AFL",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-07-18",
+      "date": "Jul 18, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1e086831-c7e8-43cd-a11d-dd366a27f400/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "CB",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-07-17",
+      "date": "Jul 17, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1e086831-c7e8-43cd-a11d-dd366a27f400/",
+      "source": "senate-efd"
+    },
+    {
       "name": "Angus S King, Jr.",
       "ticker": "UNH",
       "action": "SELL",
@@ -10279,6 +11623,18 @@
       "source": "senate-efd"
     },
     {
+      "name": "Gary C Peters",
+      "ticker": "OGN",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-07-10",
+      "date": "Jul 10, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/18a1aea6-282e-4152-b3dd-d773e0302c7e/",
+      "source": "senate-efd"
+    },
+    {
       "name": "John Boozman",
       "ticker": "HYG",
       "action": "SELL",
@@ -10288,6 +11644,18 @@
       "date": "Jul 8, 2025",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/331e9f42-09c3-4edc-b923-a1566486262c/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "GIGB",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-07-08",
+      "date": "Jul 8, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/796ac37b-f491-4311-b8aa-fe2c233f2487/",
       "source": "senate-efd"
     },
     {
@@ -10324,6 +11692,42 @@
       "date": "Jul 1, 2025",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/331e9f42-09c3-4edc-b923-a1566486262c/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "AXP",
+      "action": "BUY",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-07-01",
+      "date": "Jul 1, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/1e086831-c7e8-43cd-a11d-dd366a27f400/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Lindsey Graham",
+      "ticker": "XONE",
+      "action": "BUY",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-06-30",
+      "date": "Jun 30, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/cbd337a9-544b-45df-81cf-00b0f5df95b8/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Lindsey Graham",
+      "ticker": "BSCV",
+      "action": "BUY",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-06-30",
+      "date": "Jun 30, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/cbd337a9-544b-45df-81cf-00b0f5df95b8/",
       "source": "senate-efd"
     },
     {
@@ -11991,7 +13395,7 @@
       "dateISO": "2025-03-19",
       "date": "Mar 19, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/fb482df2-16d2-4401-911b-7a68166c2c6e/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/8292d644-09cf-45f9-8126-cbf54a114745/",
       "source": "senate-efd"
     },
     {
@@ -12003,7 +13407,7 @@
       "dateISO": "2025-03-19",
       "date": "Mar 19, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/fb482df2-16d2-4401-911b-7a68166c2c6e/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/8292d644-09cf-45f9-8126-cbf54a114745/",
       "source": "senate-efd"
     },
     {
@@ -13759,6 +15163,30 @@
       "source": "senate-efd"
     },
     {
+      "name": "Markwayne Mullin",
+      "ticker": "PDBC",
+      "action": "BUY",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-11-12",
+      "date": "Nov 12, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/748ff789-e7a2-4d19-b631-fa023b718682/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "PCLPX",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-11-12",
+      "date": "Nov 12, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/748ff789-e7a2-4d19-b631-fa023b718682/",
+      "source": "senate-efd"
+    },
+    {
       "name": "Thomas H Tuberville",
       "ticker": "ADBE",
       "action": "SELL",
@@ -13876,6 +15304,18 @@
       "date": "Oct 29, 2024",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/2b076d77-6bc1-4b67-8be9-8f45a787479f/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "PDBC",
+      "action": "BUY",
+      "value": "$250,001 - $500,000",
+      "valueMid": 375001,
+      "dateISO": "2024-10-29",
+      "date": "Oct 29, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/748ff789-e7a2-4d19-b631-fa023b718682/",
       "source": "senate-efd"
     },
     {
@@ -14851,6 +16291,18 @@
       "source": "senate-efd"
     },
     {
+      "name": "Markwayne Mullin",
+      "ticker": "ZTS",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-04-03",
+      "date": "Apr 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/324d2ffc-178b-417a-aecb-5c86481ba4bc/",
+      "source": "senate-efd"
+    },
+    {
       "name": "Thomas H Tuberville",
       "ticker": "WBA",
       "action": "BUY",
@@ -15112,6 +16564,330 @@
       "date": "Jan 4, 2024",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/42cc0368-ff0e-40af-883e-9a2ddeb4bf89/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "ZTS",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-01-04",
+      "date": "Jan 4, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "SFM",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-01-04",
+      "date": "Jan 4, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "OLLI",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-01-04",
+      "date": "Jan 4, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "GS",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-01-04",
+      "date": "Jan 4, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "FRPT",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-01-04",
+      "date": "Jan 4, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "ETN",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-01-04",
+      "date": "Jan 4, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "ELF",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-01-04",
+      "date": "Jan 4, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "CYBR",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-01-04",
+      "date": "Jan 4, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "BMI",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-01-04",
+      "date": "Jan 4, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "AXON",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-01-04",
+      "date": "Jan 4, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "ADBE",
+      "action": "BUY",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-01-02",
+      "date": "Jan 2, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "AMD",
+      "action": "BUY",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-01-02",
+      "date": "Jan 2, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "AAPL",
+      "action": "BUY",
+      "value": "$50,001 - $100,000",
+      "valueMid": 75001,
+      "dateISO": "2024-01-02",
+      "date": "Jan 2, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "AMAT",
+      "action": "BUY",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-01-02",
+      "date": "Jan 2, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "META",
+      "action": "BUY",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-01-02",
+      "date": "Jan 2, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "LRCX",
+      "action": "BUY",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-01-02",
+      "date": "Jan 2, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "NVDA",
+      "action": "BUY",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-01-02",
+      "date": "Jan 2, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "SHOP",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2023-12-22",
+      "date": "Dec 22, 2023",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "PYPL",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2023-12-22",
+      "date": "Dec 22, 2023",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "PODD",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2023-12-22",
+      "date": "Dec 22, 2023",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "INST",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2023-12-22",
+      "date": "Dec 22, 2023",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "HUBB",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2023-12-22",
+      "date": "Dec 22, 2023",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "FN",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2023-12-22",
+      "date": "Dec 22, 2023",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "FCFS",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2023-12-22",
+      "date": "Dec 22, 2023",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "EXLS",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2023-12-22",
+      "date": "Dec 22, 2023",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "CTVA",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2023-12-22",
+      "date": "Dec 22, 2023",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "CELH",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2023-12-22",
+      "date": "Dec 22, 2023",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/",
       "source": "senate-efd"
     },
     {
