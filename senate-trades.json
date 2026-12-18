@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T22:30:43.733Z",
+  "generatedAt": "2026-12-18T05:56:13.939Z",
   "source": "https://efdsearch.senate.gov",
-  "filingsProcessed": 282,
-  "filingsFailed": 10,
+  "filingsProcessed": 292,
+  "filingsFailed": 0,
   "filingsPaper": 30,
-  "tradeCount": 1408,
+  "tradeCount": 1418,
   "trades": [
     {
       "name": "A. Mitchell McConnell, Jr.",
@@ -11719,6 +11719,42 @@
       "source": "senate-efd"
     },
     {
+      "name": "Lindsey Graham",
+      "ticker": "XONE",
+      "action": "BUY",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-06-30",
+      "date": "Jun 30, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/cbd337a9-544b-45df-81cf-00b0f5df95b8/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Lindsey Graham",
+      "ticker": "BSCV",
+      "action": "BUY",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-06-30",
+      "date": "Jun 30, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/cbd337a9-544b-45df-81cf-00b0f5df95b8/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "A. Mitchell McConnell, Jr.",
+      "ticker": "LAZR",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-06-26",
+      "date": "Jun 26, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/321917b2-65f8-4370-9dc8-bf462aab5a9b/",
+      "source": "senate-efd"
+    },
+    {
       "name": "Shelley M Capito",
       "ticker": "UNH",
       "action": "SELL",
@@ -11792,6 +11828,66 @@
     },
     {
       "name": "John W Hickenlooper",
+      "ticker": "CMG",
+      "action": "SELL",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2025-06-12",
+      "date": "Jun 12, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/8bbbda05-9155-43c0-a273-352b87c5273f/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "UNH",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-06-11",
+      "date": "Jun 11, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/9e9e74e9-25bf-45a6-9d79-5f33173e055e/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "MU",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-06-11",
+      "date": "Jun 11, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/9e9e74e9-25bf-45a6-9d79-5f33173e055e/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "TBLL",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-06-11",
+      "date": "Jun 11, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/d32a2469-2157-4352-886c-cc992fd13d2f/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "AVGO",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-06-11",
+      "date": "Jun 11, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/d32a2469-2157-4352-886c-cc992fd13d2f/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John W Hickenlooper",
       "ticker": "PLTR",
       "action": "SELL",
       "value": "$1,001 - $15,000",
@@ -11800,6 +11896,30 @@
       "date": "Jun 3, 2025",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/8036348f-2470-41f7-be97-d822d0b17e7c/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Ron L Wyden",
+      "ticker": "PFE",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-06-03",
+      "date": "Jun 3, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/fe7c39b7-a8ee-4011-b0f6-ab3a320546a0/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "A. Mitchell McConnell, Jr.",
+      "ticker": "WFC",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-06-01",
+      "date": "Jun 1, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/d1af8002-3bf0-4188-aca4-87007c729893/",
       "source": "senate-efd"
     },
     {
