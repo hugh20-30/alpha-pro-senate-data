@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T22:26:58.225Z",
+  "generatedAt": "2026-12-27T06:35:33.918Z",
   "source": "https://efdsearch.senate.gov",
-  "filingsProcessed": 285,
-  "filingsFailed": 10,
+  "filingsProcessed": 295,
+  "filingsFailed": 0,
   "filingsPaper": 30,
-  "tradeCount": 1442,
+  "tradeCount": 1451,
   "trades": [
     {
       "name": "A. Mitchell McConnell, Jr.",
@@ -10567,6 +10567,54 @@
       "source": "senate-efd"
     },
     {
+      "name": "Jerry Moran,",
+      "ticker": "GOOG",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-09-23",
+      "date": "Sep 23, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/b83b6502-520b-4403-9777-60f6c2d93bc1/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Jerry Moran,",
+      "ticker": "BRK.B",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-09-23",
+      "date": "Sep 23, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/b83b6502-520b-4403-9777-60f6c2d93bc1/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "WAB",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-09-23",
+      "date": "Sep 23, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/54f81688-28f3-42cf-bba2-af5b3982b88b/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Markwayne Mullin",
+      "ticker": "WAB",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-09-23",
+      "date": "Sep 23, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/54f81688-28f3-42cf-bba2-af5b3982b88b/",
+      "source": "senate-efd"
+    },
+    {
       "name": "Adam B Schiff",
       "ticker": "AAPL",
       "action": "SELL",
@@ -10624,6 +10672,18 @@
       "date": "Sep 17, 2025",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/f87f8a40-efa5-43df-ad71-56327f5a18ce/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John Boozman",
+      "ticker": "GOOGL",
+      "action": "BUY",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-09-17",
+      "date": "Sep 17, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/c8fa5a56-c0db-4cf4-8370-c81d858f9ca9/",
       "source": "senate-efd"
     },
     {
@@ -10879,6 +10939,42 @@
       "source": "senate-efd"
     },
     {
+      "name": "John W Hickenlooper",
+      "ticker": "INTU",
+      "action": "BUY",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2025-09-02",
+      "date": "Sep 2, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/8a808088-5410-434a-a082-cf86637ba3d7/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John W Hickenlooper",
+      "ticker": "PEP",
+      "action": "SELL",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2025-09-02",
+      "date": "Sep 2, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/8a808088-5410-434a-a082-cf86637ba3d7/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "John W Hickenlooper",
+      "ticker": "PANW",
+      "action": "BUY",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2025-09-02",
+      "date": "Sep 2, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/8a808088-5410-434a-a082-cf86637ba3d7/",
+      "source": "senate-efd"
+    },
+    {
       "name": "A. Mitchell McConnell, Jr.",
       "ticker": "WFC",
       "action": "BUY",
@@ -10888,6 +10984,18 @@
       "date": "Sep 1, 2025",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/bf5feb82-a589-4318-a3ba-5905269d580a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "James Conley Justice, II",
+      "ticker": "PEBO",
+      "action": "SELL",
+      "value": "$250,001 - $500,000",
+      "valueMid": 375001,
+      "dateISO": "2025-08-28",
+      "date": "Aug 28, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/8ee74188-75a9-4289-b6bd-5ccb94fd6b18/",
       "source": "senate-efd"
     },
     {
