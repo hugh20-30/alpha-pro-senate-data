@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28T07:24:51.979Z",
+  "generatedAt": "2026-12-28T23:00:40.205Z",
   "source": "https://efdsearch.senate.gov",
-  "filingsProcessed": 295,
-  "filingsFailed": 0,
+  "filingsProcessed": 285,
+  "filingsFailed": 10,
   "filingsPaper": 30,
-  "tradeCount": 1451,
+  "tradeCount": 1441,
   "trades": [
     {
       "name": "A. Mitchell McConnell, Jr.",
@@ -12139,18 +12139,6 @@
       "source": "senate-efd"
     },
     {
-      "name": "A. Mitchell McConnell, Jr.",
-      "ticker": "LAZR",
-      "action": "SELL",
-      "value": "$15,001 - $50,000",
-      "valueMid": 32501,
-      "dateISO": "2025-06-26",
-      "date": "Jun 26, 2025",
-      "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/321917b2-65f8-4370-9dc8-bf462aab5a9b/",
-      "source": "senate-efd"
-    },
-    {
       "name": "Shelley M Capito",
       "ticker": "UNH",
       "action": "SELL",
@@ -12236,30 +12224,6 @@
     },
     {
       "name": "John Boozman",
-      "ticker": "UNH",
-      "action": "SELL",
-      "value": "$1,001 - $15,000",
-      "valueMid": 8001,
-      "dateISO": "2025-06-11",
-      "date": "Jun 11, 2025",
-      "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/9e9e74e9-25bf-45a6-9d79-5f33173e055e/",
-      "source": "senate-efd"
-    },
-    {
-      "name": "John Boozman",
-      "ticker": "MU",
-      "action": "SELL",
-      "value": "$1,001 - $15,000",
-      "valueMid": 8001,
-      "dateISO": "2025-06-11",
-      "date": "Jun 11, 2025",
-      "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/9e9e74e9-25bf-45a6-9d79-5f33173e055e/",
-      "source": "senate-efd"
-    },
-    {
-      "name": "John Boozman",
       "ticker": "TBLL",
       "action": "BUY",
       "value": "$1,001 - $15,000",
@@ -12304,18 +12268,6 @@
       "date": "Jun 3, 2025",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/fe7c39b7-a8ee-4011-b0f6-ab3a320546a0/",
-      "source": "senate-efd"
-    },
-    {
-      "name": "A. Mitchell McConnell, Jr.",
-      "ticker": "WFC",
-      "action": "BUY",
-      "value": "$1,001 - $15,000",
-      "valueMid": 8001,
-      "dateISO": "2025-06-01",
-      "date": "Jun 1, 2025",
-      "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/d1af8002-3bf0-4188-aca4-87007c729893/",
       "source": "senate-efd"
     },
     {
@@ -12799,42 +12751,6 @@
       "source": "senate-efd"
     },
     {
-      "name": "Jerry Moran,",
-      "ticker": "GOOG",
-      "action": "BUY",
-      "value": "$1,001 - $15,000",
-      "valueMid": 8001,
-      "dateISO": "2025-05-08",
-      "date": "May 8, 2025",
-      "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/56ecce5e-12a2-43db-916c-52cd3ba3a375/",
-      "source": "senate-efd"
-    },
-    {
-      "name": "Shelley M Capito",
-      "ticker": "GOOGL",
-      "action": "BUY",
-      "value": "$1,001 - $15,000",
-      "valueMid": 8001,
-      "dateISO": "2025-05-08",
-      "date": "May 8, 2025",
-      "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/382eb074-7a02-42de-ac55-12372a6be649/",
-      "source": "senate-efd"
-    },
-    {
-      "name": "David H McCormick",
-      "ticker": "IJR",
-      "action": "SELL",
-      "value": "$1,001 - $15,000",
-      "valueMid": 8001,
-      "dateISO": "2025-05-06",
-      "date": "May 6, 2025",
-      "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/51edfa22-1827-41ce-8ba4-511b8ce62af4/",
-      "source": "senate-efd"
-    },
-    {
       "name": "Katie Britt",
       "ticker": "AMZN",
       "action": "BUY",
@@ -12904,18 +12820,6 @@
       "date": "Apr 29, 2025",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/3d05b76c-8d7a-4ff0-8d76-b66e8770018d/",
-      "source": "senate-efd"
-    },
-    {
-      "name": "Shelley M Capito",
-      "ticker": "GOOGL",
-      "action": "BUY",
-      "value": "$1,001 - $15,000",
-      "valueMid": 8001,
-      "dateISO": "2025-04-29",
-      "date": "Apr 29, 2025",
-      "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/177da1cd-00da-40c7-b244-5dab13d3fc50/",
       "source": "senate-efd"
     },
     {
@@ -13420,30 +13324,6 @@
       "date": "Apr 11, 2025",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/3d05b76c-8d7a-4ff0-8d76-b66e8770018d/",
-      "source": "senate-efd"
-    },
-    {
-      "name": "Shelley M Capito",
-      "ticker": "TGT",
-      "action": "SELL",
-      "value": "$1,001 - $15,000",
-      "valueMid": 8001,
-      "dateISO": "2025-04-11",
-      "date": "Apr 11, 2025",
-      "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/177da1cd-00da-40c7-b244-5dab13d3fc50/",
-      "source": "senate-efd"
-    },
-    {
-      "name": "Shelley M Capito",
-      "ticker": "NKE",
-      "action": "SELL",
-      "value": "$1,001 - $15,000",
-      "valueMid": 8001,
-      "dateISO": "2025-04-10",
-      "date": "Apr 10, 2025",
-      "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/177da1cd-00da-40c7-b244-5dab13d3fc50/",
       "source": "senate-efd"
     },
     {
