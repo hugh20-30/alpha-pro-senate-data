@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T07:42:04.899Z",
+  "generatedAt": "2026-12-29T20:30:06.083Z",
   "source": "https://efdsearch.senate.gov",
-  "filingsProcessed": 279,
-  "filingsFailed": 16,
+  "filingsProcessed": 295,
+  "filingsFailed": 0,
   "filingsPaper": 30,
-  "tradeCount": 1363,
+  "tradeCount": 1451,
   "trades": [
     {
       "name": "A. Mitchell McConnell, Jr.",
@@ -1324,6 +1324,18 @@
       "date": "Jul 21, 2026",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/60c01547-0cf9-46c6-9ce6-f0102f5941f6/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Sheldon Whitehouse",
+      "ticker": "LOW",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-07-20",
+      "date": "Jul 20, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/96db6e64-f7c3-4483-b0aa-af10ba2bdbbd/",
       "source": "senate-efd"
     },
     {
@@ -9171,7 +9183,7 @@
       "dateISO": "2025-12-17",
       "date": "Dec 17, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/b2bdf363-af39-43c8-ae93-13ed14aa3752/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/57cf1745-e3dd-4afd-8685-228153848631/",
       "source": "senate-efd"
     },
     {
@@ -9183,7 +9195,7 @@
       "dateISO": "2025-12-17",
       "date": "Dec 17, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/b2bdf363-af39-43c8-ae93-13ed14aa3752/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/57cf1745-e3dd-4afd-8685-228153848631/",
       "source": "senate-efd"
     },
     {
@@ -9195,7 +9207,7 @@
       "dateISO": "2025-12-17",
       "date": "Dec 17, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/b2bdf363-af39-43c8-ae93-13ed14aa3752/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/57cf1745-e3dd-4afd-8685-228153848631/",
       "source": "senate-efd"
     },
     {
@@ -9207,7 +9219,7 @@
       "dateISO": "2025-12-17",
       "date": "Dec 17, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/b2bdf363-af39-43c8-ae93-13ed14aa3752/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/57cf1745-e3dd-4afd-8685-228153848631/",
       "source": "senate-efd"
     },
     {
@@ -9219,7 +9231,7 @@
       "dateISO": "2025-12-17",
       "date": "Dec 17, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/b2bdf363-af39-43c8-ae93-13ed14aa3752/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/57cf1745-e3dd-4afd-8685-228153848631/",
       "source": "senate-efd"
     },
     {
@@ -13047,7 +13059,7 @@
       "dateISO": "2025-04-15",
       "date": "Apr 15, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
       "source": "senate-efd"
     },
     {
@@ -13059,7 +13071,7 @@
       "dateISO": "2025-04-15",
       "date": "Apr 15, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
       "source": "senate-efd"
     },
     {
@@ -13071,7 +13083,7 @@
       "dateISO": "2025-04-15",
       "date": "Apr 15, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
       "source": "senate-efd"
     },
     {
@@ -13083,7 +13095,7 @@
       "dateISO": "2025-04-15",
       "date": "Apr 15, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
       "source": "senate-efd"
     },
     {
@@ -13095,7 +13107,7 @@
       "dateISO": "2025-04-15",
       "date": "Apr 15, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
       "source": "senate-efd"
     },
     {
@@ -13107,7 +13119,7 @@
       "dateISO": "2025-04-15",
       "date": "Apr 15, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
       "source": "senate-efd"
     },
     {
@@ -13119,7 +13131,7 @@
       "dateISO": "2025-04-15",
       "date": "Apr 15, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
       "source": "senate-efd"
     },
     {
@@ -13131,7 +13143,7 @@
       "dateISO": "2025-04-15",
       "date": "Apr 15, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
       "source": "senate-efd"
     },
     {
@@ -13143,7 +13155,7 @@
       "dateISO": "2025-04-15",
       "date": "Apr 15, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
       "source": "senate-efd"
     },
     {
@@ -13155,7 +13167,7 @@
       "dateISO": "2025-04-15",
       "date": "Apr 15, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
       "source": "senate-efd"
     },
     {
@@ -13167,7 +13179,7 @@
       "dateISO": "2025-04-15",
       "date": "Apr 15, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
       "source": "senate-efd"
     },
     {
@@ -13179,7 +13191,7 @@
       "dateISO": "2025-04-15",
       "date": "Apr 15, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
       "source": "senate-efd"
     },
     {
@@ -13191,7 +13203,7 @@
       "dateISO": "2025-04-15",
       "date": "Apr 15, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
       "source": "senate-efd"
     },
     {
@@ -13203,7 +13215,7 @@
       "dateISO": "2025-04-15",
       "date": "Apr 15, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
       "source": "senate-efd"
     },
     {
@@ -13215,7 +13227,7 @@
       "dateISO": "2025-04-15",
       "date": "Apr 15, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
       "source": "senate-efd"
     },
     {
@@ -13723,6 +13735,30 @@
       "source": "senate-efd"
     },
     {
+      "name": "Shelley M Capito",
+      "ticker": "META",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-03-26",
+      "date": "Mar 26, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/bb5a37f0-b259-46e9-8a2c-c27f24fe1533/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Shelley M Capito",
+      "ticker": "CEG",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-03-26",
+      "date": "Mar 26, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/bb5a37f0-b259-46e9-8a2c-c27f24fe1533/",
+      "source": "senate-efd"
+    },
+    {
       "name": "David H McCormick",
       "ticker": "BITB",
       "action": "BUY",
@@ -13915,6 +13951,18 @@
       "source": "senate-efd"
     },
     {
+      "name": "A. Mitchell McConnell, Jr.",
+      "ticker": "WFC",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2025-03-03",
+      "date": "Mar 3, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/07155f69-e46a-49db-8341-66a2fab74c3c/",
+      "source": "senate-efd"
+    },
+    {
       "name": "David H McCormick",
       "ticker": "GS",
       "action": "SELL",
@@ -13948,6 +13996,18 @@
       "date": "Feb 27, 2025",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/5823084a-1dd6-4707-aee5-53c57af4df8c/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "David H McCormick",
+      "ticker": "BITB",
+      "action": "BUY",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-02-26",
+      "date": "Feb 26, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/ac293f74-570f-4c11-9224-79686a7500a9/",
       "source": "senate-efd"
     },
     {
@@ -14074,12 +14134,12 @@
       "name": "David H McCormick",
       "ticker": "BITB",
       "action": "BUY",
-      "value": "$15,001 - $50,000",
-      "valueMid": 32501,
-      "dateISO": "2025-02-26",
-      "date": "Feb 26, 2025",
+      "value": "$50,001 - $100,000",
+      "valueMid": 75001,
+      "dateISO": "2025-02-25",
+      "date": "Feb 25, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/87e8ffc9-b032-4706-a4d1-8769a6eca634/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/ac293f74-570f-4c11-9224-79686a7500a9/",
       "source": "senate-efd"
     },
     {
@@ -14092,18 +14152,6 @@
       "date": "Feb 25, 2025",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/6cf4a78e-92f0-4201-bf73-e9b02cd8f9ef/",
-      "source": "senate-efd"
-    },
-    {
-      "name": "David H McCormick",
-      "ticker": "BITB",
-      "action": "BUY",
-      "value": "$50,001 - $100,000",
-      "valueMid": 75001,
-      "dateISO": "2025-02-25",
-      "date": "Feb 25, 2025",
-      "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/87e8ffc9-b032-4706-a4d1-8769a6eca634/",
       "source": "senate-efd"
     },
     {
@@ -15039,7 +15087,7 @@
       "dateISO": "2025-01-10",
       "date": "Jan 10, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/b52d72ba-b052-42c7-9ced-2d0b392a1691/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/d1afafd0-a78f-44ef-ae47-da99dfb01317/",
       "source": "senate-efd"
     },
     {
@@ -15051,7 +15099,7 @@
       "dateISO": "2025-01-10",
       "date": "Jan 10, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/b52d72ba-b052-42c7-9ced-2d0b392a1691/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/d1afafd0-a78f-44ef-ae47-da99dfb01317/",
       "source": "senate-efd"
     },
     {
@@ -15063,7 +15111,7 @@
       "dateISO": "2025-01-10",
       "date": "Jan 10, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/b52d72ba-b052-42c7-9ced-2d0b392a1691/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/d1afafd0-a78f-44ef-ae47-da99dfb01317/",
       "source": "senate-efd"
     },
     {
@@ -15075,7 +15123,7 @@
       "dateISO": "2025-01-10",
       "date": "Jan 10, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/b52d72ba-b052-42c7-9ced-2d0b392a1691/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/d1afafd0-a78f-44ef-ae47-da99dfb01317/",
       "source": "senate-efd"
     },
     {
@@ -15087,7 +15135,7 @@
       "dateISO": "2025-01-10",
       "date": "Jan 10, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/b52d72ba-b052-42c7-9ced-2d0b392a1691/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/d1afafd0-a78f-44ef-ae47-da99dfb01317/",
       "source": "senate-efd"
     },
     {
@@ -15099,7 +15147,7 @@
       "dateISO": "2025-01-10",
       "date": "Jan 10, 2025",
       "sector": "Other",
-      "receipt": "https://efdsearch.senate.gov/search/view/ptr/b52d72ba-b052-42c7-9ced-2d0b392a1691/",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/d1afafd0-a78f-44ef-ae47-da99dfb01317/",
       "source": "senate-efd"
     },
     {
@@ -15160,6 +15208,18 @@
       "date": "Jan 7, 2025",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/6488d95a-18fe-4753-8b42-094a070935e6/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Sheldon Whitehouse",
+      "ticker": "NVDA",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2025-01-06",
+      "date": "Jan 6, 2025",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/70c80513-d89a-4382-afa6-d80f6c1fcbf1/",
       "source": "senate-efd"
     },
     {
@@ -15403,6 +15463,30 @@
       "source": "senate-efd"
     },
     {
+      "name": "Sheldon Whitehouse",
+      "ticker": "LRCX",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-12-19",
+      "date": "Dec 19, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/70c80513-d89a-4382-afa6-d80f6c1fcbf1/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Sheldon Whitehouse",
+      "ticker": "AAPL",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-12-19",
+      "date": "Dec 19, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/70c80513-d89a-4382-afa6-d80f6c1fcbf1/",
+      "source": "senate-efd"
+    },
+    {
       "name": "Jerry Moran,",
       "ticker": "BRK.B",
       "action": "BUY",
@@ -15640,6 +15724,978 @@
       "date": "Oct 29, 2024",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/748ff789-e7a2-4d19-b631-fa023b718682/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "AAPL",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-08-26",
+      "date": "Aug 26, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2758f09a-fda9-4fb4-a465-270173a8125d/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "MDT",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-08-26",
+      "date": "Aug 26, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2758f09a-fda9-4fb4-a465-270173a8125d/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "CVS",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-08-26",
+      "date": "Aug 26, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2758f09a-fda9-4fb4-a465-270173a8125d/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "UPS",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-08-26",
+      "date": "Aug 26, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/2758f09a-fda9-4fb4-a465-270173a8125d/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "INTC",
+      "action": "SELL",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2024-05-13",
+      "date": "May 13, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "CLF",
+      "action": "SELL",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2024-05-13",
+      "date": "May 13, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "ARKK",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-10",
+      "date": "May 10, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "CLF",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-10",
+      "date": "May 10, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "GILD",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-10",
+      "date": "May 10, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "PARA",
+      "action": "SELL",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2024-05-10",
+      "date": "May 10, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "INTC",
+      "action": "SELL",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2024-05-10",
+      "date": "May 10, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "CLF",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-10",
+      "date": "May 10, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "CLF",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-05-10",
+      "date": "May 10, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "CLF",
+      "action": "SELL",
+      "value": "$50,001 - $100,000",
+      "valueMid": 75001,
+      "dateISO": "2024-05-10",
+      "date": "May 10, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "CLF",
+      "action": "SELL",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2024-05-10",
+      "date": "May 10, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "KEY",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-09",
+      "date": "May 9, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "INTC",
+      "action": "BUY",
+      "value": "$50,001 - $100,000",
+      "valueMid": 75001,
+      "dateISO": "2024-05-09",
+      "date": "May 9, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "XBI",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-08",
+      "date": "May 8, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "GOLD",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-08",
+      "date": "May 8, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "ADBE",
+      "action": "BUY",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-05-08",
+      "date": "May 8, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "SWKS",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-08",
+      "date": "May 8, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "INTC",
+      "action": "BUY",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2024-05-08",
+      "date": "May 8, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "GILD",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-08",
+      "date": "May 8, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "ARKK",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-07",
+      "date": "May 7, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "FITB",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-07",
+      "date": "May 7, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "GOLD",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-07",
+      "date": "May 7, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "CLF",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-07",
+      "date": "May 7, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "CVX",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-07",
+      "date": "May 7, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "CCJ",
+      "action": "BUY",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-07",
+      "date": "May 7, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "LSCC",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-07",
+      "date": "May 7, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "INTC",
+      "action": "BUY",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2024-05-07",
+      "date": "May 7, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "FITB",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-05-07",
+      "date": "May 7, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "GOLD",
+      "action": "SELL",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2024-05-07",
+      "date": "May 7, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "WMS",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-07",
+      "date": "May 7, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "WAT",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "V",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "VRTX",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "VRSK",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "UI",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "TER",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "TEL",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "SNPS",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "SOLV",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "RMD",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "RELX",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "QLYS",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "PG",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "PFE",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "PEP",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "PYPL",
+      "action": "SELL",
+      "value": "$100,001 - $250,000",
+      "valueMid": 175001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "PAYX",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "ODFL",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "NDSN",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "NXPI",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "NFLX",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "MSI",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "MCO",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "MPWR",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "MA",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "LULU",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "KLAC",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "INFY",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "ITW",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "HUMA",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "HUMA",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "HSY",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "JKHY",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "GGG",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "GRMN",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "GLPI",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "FDS",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "ELS",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "DECK",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "CPRT",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "CBSH",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "CTAS",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "CDNS",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "DOW",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "BRO",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "ASML",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Thomas H Tuberville",
+      "ticker": "A",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2024-05-03",
+      "date": "May 3, 2024",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/",
       "source": "senate-efd"
     },
     {
