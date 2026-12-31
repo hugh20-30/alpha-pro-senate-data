@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30T19:56:38.585Z",
+  "generatedAt": "2026-12-31T07:22:01.709Z",
   "source": "https://efdsearch.senate.gov",
-  "filingsProcessed": 295,
-  "filingsFailed": 1,
+  "filingsProcessed": 296,
+  "filingsFailed": 0,
   "filingsPaper": 30,
-  "tradeCount": 1450,
+  "tradeCount": 1451,
   "trades": [
     {
       "name": "A. Mitchell McConnell, Jr.",
@@ -1324,6 +1324,18 @@
       "date": "Jul 21, 2026",
       "sector": "Other",
       "receipt": "https://efdsearch.senate.gov/search/view/ptr/60c01547-0cf9-46c6-9ce6-f0102f5941f6/",
+      "source": "senate-efd"
+    },
+    {
+      "name": "Sheldon Whitehouse",
+      "ticker": "LOW",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-07-20",
+      "date": "Jul 20, 2026",
+      "sector": "Other",
+      "receipt": "https://efdsearch.senate.gov/search/view/ptr/96db6e64-f7c3-4483-b0aa-af10ba2bdbbd/",
       "source": "senate-efd"
     },
     {
